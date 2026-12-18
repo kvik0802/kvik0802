@@ -38,22 +38,22 @@ Previously a **Data Science Intern at Cognifyz Technologies**, working on EDA, M
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │  ML / CV / COMPRESSION                                          │
-│  PyTorch · scikit-learn · OpenCV · Tesseract/PaddleOCR           │
+│  PyTorch · scikit-learn · OpenCV · Tesseract/PaddleOCR          │
 │  Hugging Face · LoRA/PEFT · Unsloth · MoE · GGUF quantization   │
 │                                                                 │
 │  LLM APPLICATIONS & RAG                                         │
-│  LangChain · LangGraph · LlamaIndex · RAG · hybrid search        │
-│  reranking · embeddings · Pinecone · Weaviate · pgvector          │
-│  prompt engineering · MCP · structured outputs                   │
+│  LangChain · LangGraph · LlamaIndex · RAG · hybrid search       │
+│  reranking · embeddings · Pinecone · Weaviate · pgvector        │
+│  prompt engineering · MCP · structured outputs                  │
 │                                                                 │
-│  EVALUATION                                                      │
-│  F1 / Precision / Recall · LLM-as-Judge · Groundedness           │
-│  Regression Testing · Error Analysis · Precision@k                │
+│  EVALUATION                                                     │
+│  F1 / Precision / Recall · LLM-as-Judge · Groundedness          │
+│  Regression Testing · Error Analysis · Precision@k              │
 │                                                                 │
-│  ENGINEERING                                                     │
-│  Python · TypeScript · SQL · Rust · FastAPI · Docker             │
-│  Kubernetes · GitHub Actions · CI/CD · AWS · GCP · Azure          │
-│  latency & memory profiling                                      │
+│  ENGINEERING                                                    │
+│  Python · TypeScript · SQL · Rust · FastAPI · Docker            │
+│  Kubernetes · GitHub Actions · CI/CD · AWS · GCP · Azure        │
+│  latency & memory profiling                                     │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
